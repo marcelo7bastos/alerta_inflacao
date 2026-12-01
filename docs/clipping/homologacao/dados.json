@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "status": "DEMONSTRAÇÃO — dados sintéticos, não constitui notícia",
+  "updated_at": "2026-12-01T09:30:00-03:00",
+  "summary": "Edição de teste para validar navegação, armazenamento e download. Nenhum dado econômico real é apresentado.",
+  "articles": [
+    {
+      "source": "Fonte fictícia",
+      "published": "01/12/2026",
+      "title": "Exemplo de notícia sobre preços de alimentos",
+      "summary": "Texto demonstrativo para testar o portal.",
+      "analysis": "Exemplo de análise: distinguir variação no atacado de variação no IPCA.",
+      "url": ""
+    }
+  ]
+}
